@@ -1,0 +1,14 @@
+# Real client data, reports and local test output never belong in this repository
+clients.csv
+my-networks.json
+site-details.json
+Screens/
+*-log.txt
+*.cms
+*.pfx
+scan-*.json
+devices*.csv
+demo-report.html
+site-report.html
+report-ids.csv
+copy-id.txt
