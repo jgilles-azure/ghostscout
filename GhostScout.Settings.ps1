@@ -1,6 +1,9 @@
 <#
     Your own details. This is the only script you need to edit. Run Setup again after changing it.
 #>
+
+# Copyright (c) 2026 Jeff Jean Gilles. MIT License. https://github.com/jgilles-azure/ghostscout
+
 $global:GsSettings = @{
     # Shown in the window, on every report and in the watermark.
     Owner              = 'Your Name'

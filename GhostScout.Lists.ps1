@@ -2,6 +2,9 @@
     The choices shown in GhostScout's dropdowns. Every dropdown also accepts typed text.
     Client names are NOT in here. They live in %LOCALAPPDATA%\GhostScout\clients.csv on this computer.
 #>
+
+# Copyright (c) 2026 Jeff Jean Gilles. MIT License. https://github.com/jgilles-azure/ghostscout
+
 $GsAreas = 'Server room', 'Main closet (MDF)', 'Network closet (IDF)', 'Office', 'Front desk', 'Conference room',
     'Basement', 'Warehouse', 'Electrical room', 'Outdoor cabinet'
 

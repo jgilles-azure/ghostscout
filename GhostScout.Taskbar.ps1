@@ -2,6 +2,9 @@
     Gives the GhostScout window and its shortcuts the same Windows app ID, so the taskbar shows
     one GhostScout button instead of grouping it with PowerShell. Cosmetic only.
 #>
+
+# Copyright (c) 2026 Jeff Jean Gilles. MIT License. https://github.com/jgilles-azure/ghostscout
+
 $GhostAppId = 'Ghost.GhostScout'
 if (-not ('GhostTaskbar' -as [type])) {
     Add-Type -IgnoreWarnings -TypeDefinition @'

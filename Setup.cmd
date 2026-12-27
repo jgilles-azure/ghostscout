@@ -1,4 +1,5 @@
 @echo off
+rem Copyright (c) 2026 Jeff Jean Gilles. MIT License. https://github.com/jgilles-azure/ghostscout
 title GhostScout setup
 echo.
 echo   GhostScout setup

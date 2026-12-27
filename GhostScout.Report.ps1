@@ -4,6 +4,8 @@
     and writes the report and CSV. Loaded by GhostScout.Engine.ps1. Sends nothing.
 #>
 
+# Copyright (c) 2026 Jeff Jean Gilles. MIT License. https://github.com/jgilles-azure/ghostscout
+
 #region ---------- Device types ----------
 
 # Every type belongs to one category. Reports list categories in this order.

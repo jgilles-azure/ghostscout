@@ -6,6 +6,9 @@
     -SelfTest <file>   run the engine checks, write the results to <file>, and exit
     -Snapshot <folder> save a picture of every page (made-up data) and exit
 #>
+
+# Copyright (c) 2026 Jeff Jean Gilles. MIT License. https://github.com/jgilles-azure/ghostscout
+
 param([string]$SelfTest, [string]$Snapshot)
 $ErrorActionPreference = 'Stop'
 $enginePath = Join-Path $PSScriptRoot 'GhostScout.Engine.ps1'

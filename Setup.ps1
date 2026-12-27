@@ -3,6 +3,9 @@
     Needs no administrator rights and changes no security settings.
     Everything it finds is written to setup-log.txt next to this file.
 #>
+
+# Copyright (c) 2026 Jeff Jean Gilles. MIT License. https://github.com/jgilles-azure/ghostscout
+
 $ErrorActionPreference = 'Stop'
 $here = $PSScriptRoot
 $final = Join-Path $env:LOCALAPPDATA 'GhostScout\App'

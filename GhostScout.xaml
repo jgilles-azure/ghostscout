@@ -3,6 +3,7 @@
         Title="GhostScout" Width="1240" Height="860" MinWidth="1040" MinHeight="720"
         WindowStartupLocation="CenterScreen" Background="#040804" Foreground="#C6F2D2"
         FontFamily="Cascadia Mono, Consolas" FontSize="13" UseLayoutRounding="True">
+    <!-- Copyright (c) 2026 Jeff Jean Gilles. MIT License. https://github.com/jgilles-azure/ghostscout -->
   <Window.Resources>
     <SolidColorBrush x:Key="Neon" Color="#00FF66"/>
     <SolidColorBrush x:Key="Text" Color="#C6F2D2"/>
@@ -353,6 +354,7 @@
             <TextBlock x:Name="TxtOwner" FontSize="12" Foreground="{StaticResource Neon}"/>
             <TextBlock x:Name="TxtSeal" FontSize="12" Margin="0,3,0,0"/>
             <TextBlock x:Name="TxtCopy" FontSize="11" Foreground="{StaticResource Soft}" Margin="0,3,0,0"/>
+            <TextBlock Text="© 2026 Jeff Jean Gilles" FontSize="11" Foreground="{StaticResource Soft}" Margin="0,3,0,0"/>
           </StackPanel>
         </DockPanel>
       </Border>

@@ -8,6 +8,9 @@
             read. It keeps the sender's address and the port number, never the content, and
             never who was talking to whom. On a mirror port this shows every device in use.
 #>
+
+# Copyright (c) 2026 Jeff Jean Gilles. MIT License. https://github.com/jgilles-azure/ghostscout
+
 param(
     [Parameter(Mandatory)][int]$IfIndex,
     [Parameter(Mandatory)][ValidateRange(5, 3600)][int]$Seconds,

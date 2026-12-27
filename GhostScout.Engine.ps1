@@ -3,6 +3,9 @@
     GhostScout engine: all scanning, safety and report logic. No windows and no prompts.
     Never logs in to anything, never tries passwords, never changes a device.
 #>
+
+# Copyright (c) 2026 Jeff Jean Gilles. MIT License. https://github.com/jgilles-azure/ghostscout
+
 $ErrorActionPreference = 'Stop'
 . (Join-Path $PSScriptRoot 'GhostScout.Settings.ps1')
 . (Join-Path $PSScriptRoot 'GhostScout.Report.ps1')
@@ -55,7 +58,7 @@ function Get-CodeSeal {
 
 function Get-GsMark([string]$ReportId) {
     # The signature line that goes on every report.
-    "GhostScout by $($GS.Owner) | report $ReportId | copy $($GS.Copy) | build $($GS.Build) | $($GS.Seal)"
+    "GhostScout by $($GS.Owner) | report $ReportId | copy $($GS.Copy) | build $($GS.Build) | $($GS.Seal) | app (c) 2026 Jeff Jean Gilles"
 }
 
 function Get-GsInfo { [pscustomobject]@{ Owner = $GS.Owner; Version = $GS.Version; Build = $GS.Build; Copy = $GS.Copy; Seal = $GS.Seal; Types = @($TypeCategory.Keys) } }
@@ -1379,7 +1382,7 @@ function Test-GsEngine {
     $second = New-SiteHtml @($pinged) @(Get-SiteDevice @($pinged) $notes) '' 'GSR-SELFTEST' $notes
     Check 'Restricted note admits a ping' ($second -match 'was pinged' -and $second -notmatch 'Nothing was sent to these devices') 'True'
     Check 'Report is grouped by VLAN' ($page -match 'VLAN 30 - Demo IoT' -and $page -match 'Thermostat') 'True'
-    Check 'Report carries the signature' ($page -match "GhostScout by $([regex]::Escape((E $GS.Owner)))" -and ([regex]::Matches($page, 'GSR-SELFTEST').Count -ge 5)) 'True'
+    Check 'Report carries the signature' ($page -match "GhostScout by $([regex]::Escape((E $GS.Owner)))" -and ([regex]::Matches($page, 'GSR-SELFTEST').Count -ge 5) -and $page -match 'app \(c\) 2026 Jeff Jean Gilles') 'True'
     Check 'Pasted list' (@(Read-AddressList '' "192.0.2.41 0011.2233.4441`r`n192.0.2.42 00:11:22:33:44:42").Count) 2
 
     # Import: Windows, Cisco and SonicWall-style lines.
